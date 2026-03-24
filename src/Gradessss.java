@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class grade {
+public class Gradessss {
 
     public static void main(String[] args) {
 
@@ -49,7 +49,7 @@ public class grade {
                 }
             }
         }
-
+        System.out.println("hello");
         System.out.println("Students Sorted by Grades (Ascending):");
 
         for (int i = 0; i < students.length; i++) {
